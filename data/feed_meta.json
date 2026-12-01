@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-30T20:59:38+00:00",
+ "generated": "2026-12-01T10:30:55+00:00",
  "build": "v3",
  "attribution": [
   "historic data: Jeff Sackmann archive, CC BY-NC-SA 4.0",
   "fresh data: TennisMyLife (stats.tennismylife.org), MIT license"
  ],
  "counters": {
-  "new_matches": 7070,
+  "new_matches": 7078,
   "ranked": 3812
  }
 }
